@@ -1,3 +1,35 @@
+## Relation Ontology · Independent study guide
+
+[Explore Relation Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations)
+
+v2026-09-04 · 2026-09-07 · OBO Relations. Search the properties to inspect relation declarations and their domain and range. [Publisher download](https://raw.githubusercontent.com/oborel/obo-relations/v2026-09-04/ro.owl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/obo-relations/"><img src="https://raw.githubusercontent.com/thompson-axiomata/obo-relations/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Relation Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/obo-relations/) · 18 classes, 749 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/ro.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/ro> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/ro/> |
+| **License** | [CC0 1.0](https://obofoundry.org/ontology/ro.html) |
+
+RO supplies relations for biological modeling. Check the domain and range before using a relation between two entities.
+
+```mermaid
+flowchart LR
+    A["Heart"] -->|"part of"| B["Circulatory system"]
+    B -->|"has part"| C["Blood vessel"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [oborel/obo-relations](https://github.com/oborel/obo-relations) at [`00baebc0ed`](https://github.com/oborel/obo-relations/commit/00baebc0ed7088d0b1e86f997f5d509fee048193). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/obo-relations/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=obo-relations">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=obo-relations">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=obo-relations">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=obo-relations">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=obo-relations">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=obo-relations">Book a call</a></p>
+
+---
+
 [![DOI](https://zenodo.org/badge/13996/oborel/obo-relations.svg)](https://zenodo.org/badge/latestdoi/13996/oborel/obo-relations)
 [![Build Status](https://travis-ci.org/oborel/obo-relations.svg?branch=master)](https://travis-ci.org/oborel/obo-relations)
 
