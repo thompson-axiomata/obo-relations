@@ -1,8 +1,12 @@
-## Relation Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Relation Ontology · Independent study guide
 
 [Explore Relation Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations)
 
 v2026-09-04 · 2026-09-07 · OBO Relations. Search the properties to inspect relation declarations and their domain and range. [Publisher download](https://raw.githubusercontent.com/oborel/obo-relations/v2026-09-04/ro.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Relation Ontology (RO) architecture: structure and place, processes and time, life and similarity"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/obo-relations/"><img src="https://raw.githubusercontent.com/thompson-axiomata/obo-relations/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Relation Ontology, 32 of its best-connected classes"></a></p>
 

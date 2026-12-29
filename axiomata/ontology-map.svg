@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 828" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Relation Ontology (RO) architecture</title>
+<desc id="d">Structure and place: Parts and location, Function, Genes, Chemistry; Processes and time: Cause, Participation, Time, Development; Life and similarity: Interaction, Ecology, Evolution, Similarity</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Relation Ontology (RO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Shared relations that connect OBO ontologies</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">694 relations</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Structure and place</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">What things are made of and</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">where they are</text>
+<rect x="24" y="354.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="354.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="388.0" font-size="18" fill="#23617a" font-weight="700">Processes and time</text>
+<text x="46.0" y="411.0" font-size="13" fill="#4c5d69" font-weight="400">What happens and in which</text>
+<text x="46.0" y="429.0" font-size="13" fill="#4c5d69" font-weight="400">order</text>
+<rect x="24" y="562.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="562.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="596.0" font-size="18" fill="#008881" font-weight="700">Life and similarity</text>
+<text x="46.0" y="619.0" font-size="13" fill="#4c5d69" font-weight="400">How organisms and features</text>
+<text x="46.0" y="637.0" font-size="13" fill="#4c5d69" font-weight="400">relate</text>
+<path d="M809.0 486.0L809.0 541.0Q809.0 550.0 800.0 550.0L452.0 550.0Q443.0 550.0 443.0 541.0L443.0 486.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M433.0 582.0L433.0 523.0Q433.0 518.0 438.0 518.0L438.0 518.0Q443.0 518.0 443.0 513.0L443.0 486.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 582.0L817.0 527.0Q817.0 518.0 808.0 518.0L478.0 518.0Q469.0 518.0 469.0 527.0L469.0 582.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 582.0L1549.0 527.0Q1549.0 518.0 1540.0 518.0L1192.0 518.0Q1183.0 518.0 1183.0 527.0L1183.0 582.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Parts and location</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">111</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >overlaps</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >connected to</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >in branching relationship with</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Function</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">26</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >biomechanically related to</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >output of</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >involved in or involved in regul…</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Genes</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >expressed in</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >expresses</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >transcribed to</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Chemistry</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">11</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >is protonated form of</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >is deprotonated form of</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >is tautomer of</text>
+<rect x="325.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Cause</text>
+<text x="549.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">105</text>
+<text x="337.0" y="428.0" font-size="13.5" fill="#19242d" >causal relation between entities</text>
+<text x="337.0" y="449.0" font-size="13.5" fill="#19242d" >causal relation between material…</text>
+<text x="337.0" y="470.0" font-size="13.5" fill="#19242d" >causal relation between processes</text>
+<rect x="1057.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Participation</text>
+<text x="1281.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">40</text>
+<text x="1069.0" y="428.0" font-size="13.5" fill="#19242d" >results in changes to anatomical…</text>
+<text x="1069.0" y="449.0" font-size="13.5" fill="#19242d" >has input</text>
+<text x="1069.0" y="470.0" font-size="13.5" fill="#19242d" >has output</text>
+<rect x="691.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Time</text>
+<text x="915.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">40</text>
+<text x="703.0" y="428.0" font-size="13.5" fill="#19242d" >precedes</text>
+<text x="703.0" y="449.0" font-size="13.5" fill="#19242d" >ends after</text>
+<text x="703.0" y="470.0" font-size="13.5" fill="#19242d" >ends during</text>
+<rect x="1423.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Development</text>
+<text x="1647.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">30</text>
+<text x="1435.0" y="428.0" font-size="13.5" fill="#19242d" >developmentally preceded by</text>
+<text x="1435.0" y="449.0" font-size="13.5" fill="#19242d" >has developmental potential invo…</text>
+<text x="1435.0" y="470.0" font-size="13.5" fill="#19242d" >results in developmental progres…</text>
+<rect x="325.0" y="582.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 592.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="605.0" font-size="15" fill="#fff" font-weight="700">Interaction</text>
+<text x="549.0" y="605.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">16</text>
+<text x="337.0" y="636.0" font-size="13.5" fill="#19242d" >molecularly interacts with</text>
+<text x="337.0" y="657.0" font-size="13.5" fill="#19242d" >genetically interacts with</text>
+<rect x="691.0" y="582.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 592.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="605.0" font-size="15" fill="#fff" font-weight="700">Ecology</text>
+<text x="915.0" y="605.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">75</text>
+<text x="703.0" y="636.0" font-size="13.5" fill="#19242d" >biotically interacts with</text>
+<text x="703.0" y="657.0" font-size="13.5" fill="#19242d" >has habitat</text>
+<text x="703.0" y="678.0" font-size="13.5" fill="#19242d" >ecologically co-occurs with</text>
+<rect x="1057.0" y="582.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 592.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="605.0" font-size="15" fill="#fff" font-weight="700">Evolution</text>
+<text x="1281.0" y="605.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="1069.0" y="636.0" font-size="13.5" fill="#19242d" >derived by descent from</text>
+<text x="1069.0" y="657.0" font-size="13.5" fill="#19242d" >has derived by descendant</text>
+<text x="1069.0" y="678.0" font-size="13.5" fill="#19242d" >in taxon</text>
+<rect x="1423.0" y="582.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 592.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="605.0" font-size="15" fill="#fff" font-weight="700">Similarity</text>
+<text x="1647.0" y="605.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">65</text>
+<text x="1435.0" y="636.0" font-size="13.5" fill="#19242d" >in homology relationship with</text>
+<text x="1435.0" y="657.0" font-size="13.5" fill="#19242d" >in homoplasy relationship with</text>
+<text x="1435.0" y="678.0" font-size="13.5" fill="#19242d" >in homocracy relationship with</text>
+<text x="46.0" y="752.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 748.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="752.0" font-size="13" fill="#4c5d69" >specializes</text>
+<text x="298.0" y="752.0" font-size="13" fill="#4c5d69" >Numbers count relations. Names are the main relations inside.</text>
+<path d="M24 772.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="800.0" font-size="13" fill="#4c5d69" >Source: RO v2026-09-04</text>
+<text x="1712.0" y="800.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
