@@ -1,6 +1,6 @@
 ## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Relation Ontology · Independent study guide
 
-[Explore Relation Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations)
+[Explore Relation Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#relation-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ro/) · [Publisher resource](https://github.com/oborel/obo-relations) · [Official documentation](https://oborel.github.io/obo-relations/)
 
 v2026-09-04 · 2026-09-07 · OBO Relations. Search the properties to inspect relation declarations and their domain and range. [Publisher download](https://raw.githubusercontent.com/oborel/obo-relations/v2026-09-04/ro.owl)
 
